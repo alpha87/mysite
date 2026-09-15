@@ -1,5 +1,5 @@
 ---
-title: "发现宝藏英语单词书：The Usborne First Thousand Words 场景化记忆全攻略"
+title: "发现宝藏英语单词书·The Usborne First Thousand Words 场景化记忆全攻略"
 description: "深度评测经典英语启蒙书《The Usborne First Thousand Words in English》，涵盖卧室、厨房、医院等生活全场景单词。提供夸克网盘资源下载，适合少儿启蒙及成人零基础词汇积累。"
 date: 2026-02-12
 lastmod: 2026-02-12
@@ -37,4 +37,3 @@ slug: "the-usborne-first-thousand-words-in-english-resource"
 每天专注攻克一个场景，尝试在日常生活中看到对应物品时，用英文大声说出它的名字。通过这种反复的视觉与语言联觉，单词会自然而然地变成你潜意识的一部分。
 
 ![image.png](https://s2.loli.net/2026/01/16/lJzpoe753NxODQg.png)
-

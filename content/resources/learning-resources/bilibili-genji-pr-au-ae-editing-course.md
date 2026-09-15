@@ -1,13 +1,13 @@
 ---
-title: "B站GenJi全能剪辑师入门班：PR+AU+AE从0到1系统教程"
-description: "B站精品课《GenJi是真想教会你：PR+AU+AE全能剪辑师入门班》完整资源，涵盖Premiere剪辑、Audition音频处理、After Effects特效合成全流程教学，适合零基础新手快速掌握视频剪辑与后期制作核心技能，附完整课程下载链接。"
+title: "B站GenJi全能剪辑师入门班·PR+AU+AE从0到1系统教程"
+description: "B站精品课《GenJi是真想教会你·PR+AU+AE全能剪辑师入门班》完整资源，涵盖Premiere剪辑、Audition音频处理、After Effects特效合成全流程教学，适合零基础新手快速掌握视频剪辑与后期制作核心技能，附完整课程下载链接。"
 date: 2026-07-08
 lastmod: 2026-07-08
 draft: false
 categories: ["学习资源"]
 tags: ["GenJi", "PR入门", "AU入门", "AE入门", "视频剪辑教程", "音频处理", "特效合成", "B站课程", "全能剪辑师", "后期制作", "零基础", "系统教程"]
 keywords: ["GenJi课程", "PR+AU+AE教程", "全能剪辑师入门", "B站剪辑课程", "视频剪辑入门", "音频处理教学", "After Effects教程", "Premiere教程", "Audition教程", "免费课程下载"]
-summary: "B站精品课《GenJi是真想教会你：PR+AU+AE全能剪辑师入门班》完整资源，涵盖PR剪辑、AU音频、AE特效全流程，零基础系统学习视频后期制作，附夸克网盘下载链接。"
+summary: "B站精品课《GenJi是真想教会你·PR+AU+AE全能剪辑师入门班》完整资源，涵盖PR剪辑、AU音频、AE特效全流程，零基础系统学习视频后期制作，附夸克网盘下载链接。"
 slug: "bilibili-genji-pr-au-ae-editing-course"
 ---
 {{< button href="https://pan.quark.cn/s/0ec6354bd2a5" target="_blank" >}}

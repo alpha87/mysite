@@ -1,5 +1,5 @@
 ---
-title: "解锁AI视频革命：Sora学习资源全攻略，从入门到精通最全合集"
+title: "解锁AI视频革命·Sora学习资源全攻略，从入门到精通最全合集"
 description: "深度解析OpenAI Sora视频生成模型，提供全方位的学习资源汇总。涵盖Sora基础原理、提示词工程（Prompt Engineering）、爆款案例拆解、必备插件工具等，助你快速掌握AI视频创作核心技术。"
 date: 2026-02-12
 lastmod: 2026-02-12
@@ -42,4 +42,3 @@ slug: "sora-ai-video-learning-guide-full-collection"
 配套工具与插件：搜集了目前市面上能增强 Sora 创作效率的辅助工具，让你的工作流事半功倍。
 
 在这个“技术红利期”，谁能率先掌握 Sora，谁就拥有了未来内容市场的通行证。这份攻略将是你弯道超车的核心支撑！
-

@@ -7,7 +7,7 @@ draft: false
 categories: ["学习资源"]
 tags: ["牛津高阶第10版", "OALDPE", "Mdx词典", "英语学习工具", "电子词典下载", "欧路词典资源", "深蓝词典", "牛津高阶10", "词典配置", "英语终极神器"]
 keywords: ["牛津高阶英汉双解词典第10版完美版", "OALDPE mdx 下载", "牛津高阶10版mdx", "Oxford Advanced Learner's Dictionary 10th", "leon406 牛津", "Mdict 词典资源", "英语电子词典推荐", "牛津高阶官网爬取", "OALD10 完美版", "oaldpeconfig"]
-summary: "精品英语学习资源下载：牛津高阶英汉双解词典第10版完美版（OALDPE）。由大神 leon406 深度优化，融合官网数据与官方 APP 权威翻译，支持强大的内置功能配置，英语进阶必备。"
+summary: "精品英语学习资源下载·牛津高阶英汉双解词典第10版完美版（OALDPE）。由大神 leon406 深度优化，融合官网数据与官方 APP 权威翻译，支持强大的内置功能配置，英语进阶必备。"
 slug: "oxford-advanced-learners-dictionary-10th-perfect-edition-mdx"
 ---
 

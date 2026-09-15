@@ -1,5 +1,5 @@
 ---
-title: "OpenClaw极简部署教程：快速上手实战指南"
+title: "OpenClaw极简部署教程·快速上手实战指南"
 description: "OpenClaw快速部署实战教程，详细步骤解析从环境准备到成功运行，涵盖依赖安装、配置调整、常见问题解决，帮助开发者高效部署OpenClaw项目。"
 date: 2026-03-10
 lastmod: 2026-03-10

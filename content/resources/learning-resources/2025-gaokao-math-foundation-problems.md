@@ -1,5 +1,5 @@
 ---
-title: "2025高考数学全基础题型巅峰合集：17大专题分类讲义（PDF/Word版）"
+title: "2025高考数学全基础题型巅峰合集·17大专题分类讲义（PDF/Word版）"
 description: "2025最新版高考数学基础题型全覆盖，包含集合、函数、导数、圆锥曲线等17个核心专题。70%题目源自历年高考真题与模拟题，提供无水印PDF学生版、详解答案及可编辑Word版，专为基础薄弱考生及备课教师打造。"
 date: 2026-02-12
 lastmod: 2026-02-12
@@ -18,7 +18,6 @@ slug: "2025-gaokao-math-foundation-problem-sets"
 > 百度网盘：https://pan.baidu.com/s/12L-Pfp3iQ7nX78WSMFBGKQ?pwd=fguk 提取码: fguk
 >
 > 夸克网盘：https://pan.quark.cn/s/79572ac18cb5
-
 
 {{< alert icon="fire" cardColor="#e63946" iconColor="#1d3557" textColor="#f1faee" >}}
 链接有时效，保存即永久
@@ -41,4 +40,3 @@ slug: "2025-gaokao-math-foundation-problem-sets"
 可编辑Word版：专为老师和家长准备，方便剪辑题目，制作随堂测验或个性化练习册。
 
 无论你是想要夯实基础的学生，还是在寻找高质量题库的老师，这套资料都能为你提供最扎实的支撑，助你在2025高考中稳拿基础分，冲刺高分段。
-

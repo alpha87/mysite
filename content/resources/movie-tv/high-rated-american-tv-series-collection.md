@@ -1,5 +1,5 @@
 ---
-title: "2026精品美剧合辑：HBO/Netflix高分重磅剧集，持续更新超清无删减"
+title: "2026精品美剧合辑·HBO/Netflix高分重磅剧集，持续更新超清无删减"
 description: "精选全球高分美剧资源合辑，涵盖HBO、Netflix、Showtime等各大平台重磅剧集。提供4K/1080P超清画质下载，包含权力的游戏、黑吃黑、罗马等经典大尺度神剧，支持夸克网盘一键转存，持续更新中。"
 date: 2026-02-12
 lastmod: 2026-02-12
@@ -38,4 +38,3 @@ slug: "high-quality-american-tv-shows-collection-2026"
 我们深知追剧的痛苦在于“断更”。本合辑将保持高频同步更新，第一时间收录最新季度的热门剧集，确保你的追剧清单永远处于最新状态。建议收藏本页面，随时发现更多宝藏剧集。
 
 ![image.png](https://s2.loli.net/2026/01/16/VWB3ctYl2hnmUzI.png)
-

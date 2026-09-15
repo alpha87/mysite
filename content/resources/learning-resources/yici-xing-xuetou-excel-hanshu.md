@@ -1,5 +1,5 @@
 ---
-title: "唯库《一次性学透Excel函数》完整教程：从入门到精通"
+title: "唯库《一次性学透Excel函数》完整教程·从入门到精通"
 description: "唯库出品的Excel函数系统教程，覆盖VLOOKUP、SUMIF、INDEX、MATCH等核心函数，通过实战案例讲解数据处理技巧，适合职场办公人员快速提升Excel技能，包含配套练习文件和知识点笔记。"
 date: 2026-07-09
 lastmod: 2026-07-09

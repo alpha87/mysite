@@ -1,5 +1,5 @@
 ---
-title: "万份精选简历模板合集：求职季刚需资源，靠信息差实现副业变现"
+title: "万份精选简历模板合集·求职季刚需资源，靠信息差实现副业变现"
 description: "高颜值求职简历模板合集，包含各行业精选模板。解析简历资源的副业变现逻辑，如何在小红书、咸鱼、拼多多上架销售，利用求职季信息差赚取收益，适合毕业生及副业创业者。"
 date: 2026-03-12
 lastmod: 2026-03-12
@@ -16,7 +16,6 @@ slug: "jianli-moban-heji-bianxian-project"
 - 英文简历180套 https://pan.baidu.com/s/1L4IRFvF6JHB5EJIv-AcI4Q?pwd=c4z3 提取码: c4z3
 - 求职简历模板合集 https://pan.baidu.com/s/1d9-rfQZEO3FsbwadoUBAPA?pwd=y86a 提取码: y86a
 - 考研复试简历124款 https://pan.baidu.com/s/1snkc1FoSeW_1R-K96dMx1g?pwd=rjne 提取码: rjne
-
 
 ## 夸克网盘：
 - 单页模板150套 https://pan.quark.cn/s/85d105043b19
@@ -44,4 +43,3 @@ slug: "jianli-moban-heji-bianxian-project"
 多渠道变现：你可以立即行动，将这些资源整理后上架到淘宝、小红书、拼多多、咸鱼等平台。小红书通过展示“高颜值简历”引流私域，转化率极高。
 
 对于有执行力的同学来说，这不仅是一份求职工具，更是一个低门槛起步的虚拟资源创业项目。立即行动，利用信息差开启你的变现之路！
-

@@ -1,5 +1,5 @@
 ---
-title: "The Usborne First Thousand Words in English：儿童英语启蒙场景单词书"
+title: "The Usborne First Thousand Words in English·儿童英语启蒙场景单词书"
 description: "推荐《The Usborne First Thousand Words in English》儿童英语单词书，通过卧室、厨房、浴室、医院、公园、学校、旅行、交通等日常生活场景图解，轻松掌握1000个实用英语词汇，是幼儿英语启蒙和词汇积累的宝藏资源。"
 date: 2026-02-12
 lastmod: 2026-02-12

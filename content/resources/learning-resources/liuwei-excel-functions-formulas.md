@@ -1,5 +1,5 @@
 ---
-title: "刘伟 Excel函数与公式教程：从入门到精通完整资源"
+title: "刘伟 Excel函数与公式教程·从入门到精通完整资源"
 description: "刘伟老师精讲的Excel函数与公式完整课程资源，涵盖常用函数（VLOOKUP、IF、SUMIF、INDEX、MATCH等）、数组公式、动态数组、函数嵌套技巧，以及实战案例解析。适合办公白领、数据分析初学者、会计人员系统提升Excel技能。"
 date: 2026-07-12
 lastmod: 2026-07-12

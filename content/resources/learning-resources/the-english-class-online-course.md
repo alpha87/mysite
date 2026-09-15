@@ -1,5 +1,5 @@
 ---
-title: "The English class 全方位英语口语与语法进阶课：从零基础到流利沟通"
+title: "The English class 全方位英语口语与语法进阶课·从零基础到流利沟通"
 description: "The English class 在线英语学习平台，涵盖英语语法、词汇拓展、发音矫正及雅思面试实战。由专业外教设计，专为非母语学习者打造的沉浸式英语学习方案，助你快速提升口语流利度。"
 date: 2026-02-12
 lastmod: 2026-02-12

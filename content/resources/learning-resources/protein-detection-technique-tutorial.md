@@ -1,5 +1,5 @@
 ---
-title: "蛋白检测技术实验视频高清教程：Western Blot、ELISA、免疫组化全覆盖"
+title: "蛋白检测技术实验视频高清教程·Western Blot、ELISA、免疫组化全覆盖"
 description: "蛋白检测技术实验高清视频教程，涵盖Western Blot、ELISA、免疫组化（IHC）等主流实验方法。从样本制备到结果分析，手把手教学，适合生物医学专业学生及科研人员快速掌握实验操作核心要点。"
 date: 2026-07-10
 lastmod: 2026-07-10

@@ -1,5 +1,5 @@
 ---
-title: "Apple Music 2024大陆TOP100：年度最热华语及国际金曲完整榜单"
+title: "Apple Music 2024大陆TOP100·年度最热华语及国际金曲完整榜单"
 description: "完整收录Apple Music 2024年度大陆地区最受欢迎的TOP100歌曲，涵盖周杰伦、林俊杰、Taylor Swift等顶级歌手热门作品，包含国语、粤语、英语等多语种金曲，适合歌单整理、音乐推荐及数据研究。"
 date: 2026-07-11
 lastmod: 2026-07-11

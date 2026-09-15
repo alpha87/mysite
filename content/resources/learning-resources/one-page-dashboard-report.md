@@ -1,5 +1,5 @@
 ---
-title: "一页纸仪表板报告：网易云课堂完整教程（One-Page Dashboard Report）"
+title: "一页纸仪表板报告·网易云课堂完整教程（One-Page Dashboard Report）"
 description: "网易云课堂一页纸仪表板报告完整教程，系统讲解如何用Excel制作专业的一页纸仪表板，涵盖数据清洗、图表选择、布局设计、动态交互和报告输出，适合数据分析新手和职场人士快速掌握仪表板制作核心技能。"
 date: 2026-07-12
 lastmod: 2026-07-12

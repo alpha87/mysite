@@ -1,5 +1,5 @@
 ---
-title: "MagicQuill AI换装与扩图软件：模型下载与使用教程全指南"
+title: "MagicQuill AI换装与扩图软件·模型下载与使用教程全指南"
 description: "MagicQuill AI换装与扩图软件详细教程，提供模型下载、安装步骤、换装操作指南、图像扩展技巧及常见问题解决，帮助用户轻松掌握AI图像编辑与生成技术。"
 date: 2026-03-29
 lastmod: 2026-03-29

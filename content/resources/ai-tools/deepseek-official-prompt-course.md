@@ -1,5 +1,5 @@
 ---
-title: "DeepSeek 提示词官方课：教你一指令去AI味，掌握深度思维Prompt秘籍"
+title: "DeepSeek 提示词官方课·教你一指令去AI味，掌握深度思维Prompt秘籍"
 description: "DeepSeek官方出品提示词课程，核心解决AI生成内容僵硬、AI味重等痛点。涵盖深度思维指令编写、角色扮演、任务拆解及去AI化润色技巧，助你充分发挥DeepSeek大模型潜力，产出极具人性的高质量内容。"
 date: 2026-02-12
 lastmod: 2026-02-12
@@ -37,4 +37,3 @@ slug: "deepseek-official-prompt-course-mastering-ai-content"
 在这个“全员 AI”的时代，能熟练操控 AI 的人将拥有不可撼动的竞争优势。无论你是自媒体人、学生还是职场办公族，这套官方课都将帮你把 DeepSeek 的性能推向极限。
 
 ![DeepSeek.jpeg](https://s2.loli.net/2026/01/02/uVklmhS71fodFHR.jpg)
-

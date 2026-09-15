@@ -1,5 +1,5 @@
 ---
-title: "B站最全面AE+PR+C4D教程1000集：从入门到精通"
+title: "B站最全面AE+PR+C4D教程1000集·从入门到精通"
 description: "全网最全面的AE+PR+C4D视频教程合集，共1000集，涵盖After Effects特效合成、Premiere Pro剪辑调色、C4D三维建模动画等核心内容，附赠素材插件，零基础可学，适合自学、职场提升和创意工作者。"
 date: 2026-07-09
 lastmod: 2026-07-09

@@ -1,5 +1,5 @@
 ---
-title: "秋叶Office三合一精华课：Word/Excel/PPT全精通，职场效率倍增器"
+title: "秋叶Office三合一精华课·Word/Excel/PPT全精通，职场效率倍增器"
 description: "秋叶Office三合一400节精华课程，系统涵盖Word文档排版、Excel数据透视与公式、PPT视觉设计。专为行政、人力、财务岗设计，将复杂办公操作傻瓜化，助你告别低效加班，实现升职加薪。"
 date: 2026-02-12
 lastmod: 2026-02-12
@@ -36,4 +36,3 @@ slug: "qiuye-office-sanyiyi-jinghua-kecheng"
 不要让低效的重复劳动透支你的生命。掌握这套 Office 神器，把时间留给更有价值的思考，让你的职场表现从此与众不同！
 
 ![word.png](https://s2.loli.net/2025/10/15/WrnXR45N9TOzspi.png)
-

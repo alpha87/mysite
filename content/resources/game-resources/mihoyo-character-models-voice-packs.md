@@ -1,5 +1,5 @@
 ---
-title: "MiHoYo Character Models and Voice Packs Collection (Genshin Impact, Zenless Zone Zero, Honkai: Star Rail) 115GB"
+title: "MiHoYo Character Models and Voice Packs Collection (Genshin Impact, Zenless Zone Zero, Honkai·Star Rail) 115GB"
 description: "A comprehensive collection of MiHoYo game character models and voice packs from Genshin Impact, Zenless Zone Zero, and Honkai: Star Rail, totaling 115GB. Perfect for 3D modeling enthusiasts, game developers, fan artists, and voice actors seeking high-quality assets for study, reference, or creative projects."
 date: 2026-07-08
 lastmod: 2026-07-08

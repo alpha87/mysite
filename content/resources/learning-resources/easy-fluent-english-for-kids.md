@@ -1,5 +1,5 @@
 ---
-title: "《让孩子轻松说出地道英语》：告别死记硬背，情境教学法助力英语脱口而出"
+title: "《让孩子轻松说出地道英语》·告别死记硬背，情境教学法助力英语脱口而出"
 description: "深度解析《让孩子轻松说出地道英语》核心教学法，通过趣味情境教学与互动游戏，帮助孩子在角色扮演中掌握英语思维。涵盖词汇、语感及地道口语表达技巧，让孩子自信开口聊英语。"
 date: 2026-02-12
 lastmod: 2026-02-12
@@ -19,7 +19,6 @@ slug: "easy-fluent-english-for-kids-guide"
 >
 > 夸克网盘：https://pan.quark.cn/s/c9ff1652c03b
 
-
 {{< alert icon="fire" cardColor="#e63946" iconColor="#1d3557" textColor="#f1faee" >}}
 链接有时效，保存即永久
 {{< /alert >}}
@@ -37,4 +36,3 @@ slug: "easy-fluent-english-for-kids-guide"
 如果你希望孩子能告别“哑巴英语”，在社交中自信大方地展示自己，这份地道的英语启蒙方案绝对是不二之选。
 
 ![](https://s2.loli.net/2025/10/15/KMEmVn1B8R7X2Gu.png)
-

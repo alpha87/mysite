@@ -1,13 +1,13 @@
 ---
-title: "塞尔达旷野之息Amiibo自制教程：零基础手机写入+全套硬币DIY指南"
-description: "超详细的《塞尔达传说：旷野之息》Amiibo自制保姆级教程。从NTAG215芯片选购、手机端TagMo与AmiiBoss软件配置、Key密钥导入，到核心写入步骤及精美硬币周边美化DIY，助你轻松刷出黄昏之光弓与狼大。"
+title: "塞尔达旷野之息Amiibo自制教程·零基础手机写入+全套硬币DIY指南"
+description: "超详细的《塞尔达传说·旷野之息》Amiibo自制保姆级教程。从NTAG215芯片选购、手机端TagMo与AmiiBoss软件配置、Key密钥导入，到核心写入步骤及精美硬币周边美化DIY，助你轻松刷出黄昏之光弓与狼大。"
 date: 2026-05-30
 lastmod: 2026-05-30
 draft: false
 categories: ["游戏资源"]
 tags: ["塞尔达传说", "旷野之息", "Amiibo自制", "NTAG215", "TagMo教程", "Switch外设", "游戏DIY", "荒野之息", "Amiibo数据", "保姆级教程"]
 keywords: ["塞尔达Amiibo自制", "旷野之息Amiibo教程", "NTAG215怎么写", "TagMo使用方法", "AmiiBoss教程", "塞尔达硬币制作", "黄昏之光弓怎么刷", "旷野之息刷狼大"]
-summary: "本教程详细介绍如何利用支持NFC的手机和NTAG215芯片自制《塞尔达传说：旷野之息》全套Amiibo。包含安卓与iOS双端软件操作、数据写入流程及美化避坑指南，新手也能轻松上手。"
+summary: "本教程详细介绍如何利用支持NFC的手机和NTAG215芯片自制《塞尔达传说·旷野之息》全套Amiibo。包含安卓与iOS双端软件操作、数据写入流程及美化避坑指南，新手也能轻松上手。"
 slug: "zelda-botw-amiibo-diy-tutorial"
 ---
 {{< button href="https://pan.quark.cn/s/9c20866182ff" target="_blank" >}}
@@ -38,23 +38,17 @@ slug: "zelda-botw-amiibo-diy-tutorial"
 * **NTAG215 芯片标签**：**（核心材料，千万别买错！）**
 > ⚠️ **注意：** 必须是 **NTAG215** 型号（通常有白卡、圆形白贴纸、或者水晶硬币扣形态）。NTAG213、NTAG216 或者常见的门禁卡（UID卡）都是**不能**用的。每张卡只能写入一次，写入后无法修改（不可逆）。
 
-
-
 ### 2. 软件与数据
 
 * **手机端写入软件**：
 * **安卓 (Android)**：推荐使用 **TagMo**（开源且完全免费）。
 * **苹果 (iOS)**：推荐使用 **AmiiBoss** 或 **Placiibo**（可在 App Store 下载）。
 
-
 * **Amiibo 密钥文件（Key 文件）**：
 * 通常包含两个文件：`locked-secret.bin` 和 `unfixed-info.bin`（部分新版软件只需要一个合并的 `key.bin`）。
 
-
 * **《旷野之息》Amiibo 的 BIN 数据文件**：
 * 包含野炊全套（如四英杰、林克、塞尔达、狼大等）的数据文件（扩展名为 `.bin`）。
-
-
 
 ---
 
@@ -110,12 +104,8 @@ slug: "zelda-botw-amiibo-diy-tutorial"
 * **Q：为什么提示写入失败（Write Failed）？**
 * **A：** 90% 是因为写入时芯片移动了，或者手机壳太厚阻挡了信号。摘掉手机壳，把卡片贴紧手机，再次尝试。
 
-
 * **Q：数据写错了，能擦除重写吗？**
 * **A：** **绝对不能。** NTAG215 芯片一旦成功写入 Amiibo 数据，就会被“锁死”变成只读状态。所以写入前一定要确认好加载的角色是不是你想引用的。
 
-
 * **Q：一张卡可以同时存多个游戏数据吗？**
 * **A：** 不能，一张芯片只能绑定一个 Amiibo 角色。不过《旷野之息》的 Amiibo 在《王国之泪》里也是完全通用的，不需要重新做卡。
-
-
