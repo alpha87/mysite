@@ -52,6 +52,12 @@
   pageRef = "resources/ebooks"
   weight = 43
 
+[[main]]
+  name = "音乐音频"
+  parent = "更多资源"
+  pageRef = "resources/audio-books"
+  weight = 44
+
 
 [[subnavigation]]
   name = "新手提示"
